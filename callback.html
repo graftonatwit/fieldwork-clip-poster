@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Connecting… · Fieldwork Clip Poster</title>
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<main class="wrap doc"><h1>Finishing TikTok sign-in…</h1>
+<p id="msg" class="muted">Sending you back to Fieldwork Clip Poster on your computer. This page stores nothing.</p>
+<p><a href="index.html">Back to the home page</a></p></main>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search), out = new URLSearchParams();
+  ["code","state","error","error_description","scopes"].forEach(function(k){ if (q.has(k)) out.set(k, q.get(k)); });
+  if (!q.has("code") && !q.has("error")) { document.getElementById("msg").textContent = "No sign-in to finish. Start from the Clip Poster app on your computer."; return; }
+  location.replace("http://127.0.0.1:8777/callback?" + out.toString());
+})();
+</script></body></html>
